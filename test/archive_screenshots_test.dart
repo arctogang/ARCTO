@@ -1,3 +1,5 @@
+import 'package:arcto_reader_app/screens/splash_screen.dart';
+import 'package:arcto_reader_app/widgets/about_dialog.dart';
 import 'package:arcto_reader_app/widgets/site_loader.dart';
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -119,6 +121,20 @@ void main() {
         image.dispose();
       });
     }
+
+    // The title should be the only text on the animated splash screen.
+    await render(const SplashScreen(), Brightness.light);
+    final titles = find.descendant(
+        of: find.byType(SplashScreen), matching: find.byType(Text));
+    expect(titles, findsOneWidget);
+    expect(tester.widget<Text>(titles).data, AppSite.arcto.title);
+    await capture('splash-light');
+    await tester.pumpWidget(const SizedBox());
+    // Complete the minimum display timer after disposal.
+    await tester.pump(const Duration(seconds: 3));
+    await render(const ArctoAboutDialog(), Brightness.light);
+    expect(find.text('Арктогея · Arcto'), findsOneWidget);
+    await capture('about-light');
 
     for (final brightness in Brightness.values) {
       final suffix = brightness.name;

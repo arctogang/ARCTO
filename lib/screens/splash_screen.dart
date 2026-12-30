@@ -1,10 +1,7 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../db/database_helper.dart';
 import '../models/app_site.dart';
-import '../widgets/splash_credits.dart';
 import 'root_screen.dart';
 
 /// Native Android показывает только короткий пергаментный фон. Как только
@@ -21,7 +18,6 @@ class _SplashScreenState extends State<SplashScreen>
     with TickerProviderStateMixin {
   static const _background = Color(0xFFF7EFDD);
   static const _ink = Color(0xFF4A2C17);
-  late final String _producer = chooseProducerCredit(Random());
 
   // Отдельный controller для входной анимации и отдельный для ухода.
   // Благодаря этому заставка остаётся полностью видимой, если база на
@@ -106,11 +102,6 @@ class _SplashScreenState extends State<SplashScreen>
       parent: _introController,
       curve: const Interval(0.50, 0.78, curve: Curves.easeOutCubic),
     ),
-  );
-
-  late final Animation<double> _subtitleFade = CurvedAnimation(
-    parent: _introController,
-    curve: const Interval(0.58, 0.90, curve: Curves.easeOut),
   );
 
   late final Animation<double> _exitFade = Tween<double>(
@@ -272,11 +263,6 @@ class _SplashScreenState extends State<SplashScreen>
                         height: 1,
                         color: _ink.withValues(alpha: 0.44),
                       ),
-                    ),
-                    const SizedBox(height: 10),
-                    FadeTransition(
-                      opacity: _subtitleFade,
-                      child: SplashCredits(producer: _producer),
                     ),
                   ],
                 ),

@@ -39,7 +39,7 @@ android {
     defaultConfig {
         applicationId = "com.example.arcto_reader"
         if (isGlassPreview) applicationIdSuffix = ".glasspreview"
-        resValue("string", "app_name", if (isGlassPreview) "Arcto Glass TEST" else "arctoGANG")
+        resValue("string", "app_name", if (isGlassPreview) "Arcto Glass TEST" else "Arcto")
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

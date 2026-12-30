@@ -64,7 +64,7 @@ class ArctoAboutDialog extends StatelessWidget {
       };
 
   String? get _image => switch (site) {
-        AppSite.arcto => 'assets/images/about_image.jpg.webp',
+        AppSite.arcto => 'assets/images/ouroboros.webp',
         AppSite.lenin => 'assets/images/lenin_ui/lenind1.gif.webp',
         AppSite.golovin => 'assets/images/golovin_ui/EVG-header2.jpg.webp',
         AppSite.rossia3 => 'assets/images/library_covers/rossia3_cover.webp',
@@ -82,7 +82,7 @@ class ArctoAboutDialog extends StatelessWidget {
       };
 
   String get _headline => switch (site) {
-        AppSite.arcto => 'made by A.G.D. GANG',
+        AppSite.arcto => 'Арктогея · Arcto',
         AppSite.lenin => ':ЛЕНИН: offline',
         AppSite.golovin => 'Евгений ГОЛОВИН offline',
         AppSite.rossia3 => 'РОССИЯ-3 offline (архив 2020)',

@@ -1,7 +1,7 @@
 name: arcto_reader_app
 description: "Офлайн-читалка текстов Арктогеи"
 publish_to: 'none'
-version: 1.6.0+34
+version: 1.6.1+35
 
 environment:
   sdk: ^3.5.0
@@ -85,7 +85,6 @@ flutter:
     - assets/images/bu3/
     - assets/images/library_covers/
     - assets/images/background.webp
-    - assets/images/about_image.jpg.webp
     - assets/images/ouroboros.webp
     - assets/images/sources/
     - assets/audio/musi_pusi.mp3

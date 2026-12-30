@@ -725,7 +725,7 @@ class _ArticleScreenState extends State<ArticleScreen>
       child: Center(
         child: Text(
           switch (site) {
-            AppSite.arcto => 'MADE BY А.Д. ГЭНГ',
+            AppSite.arcto => 'АРКТОГЕЯ · ОФЛАЙН',
             AppSite.lenin => ':ЛЕНИН: OFFLINE',
             AppSite.golovin => 'ЕВГЕНИЙ ГОЛОВИН OFFLINE',
             AppSite.rossia3 => 'РОССИЯ-3 OFFLINE',

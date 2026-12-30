@@ -40,12 +40,12 @@ class ArchiveLogo extends StatelessWidget {
   const ArchiveLogo({super.key});
   @override
   Widget build(BuildContext context) => Semantics(
-      label: 'Arctogang',
+      label: 'Arcto',
       image: true,
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Flexible(
             child: SizedBox(
-                width: 212,
+                width: 116,
                 height: 28,
                 child: CustomPaint(
                     painter: _LogoPainter(
@@ -68,12 +68,10 @@ class _LogoPainter extends CustomPainter {
     'C': ['01111', '10000', '10000', '10000', '10000', '10000', '01111'],
     'T': ['11111', '00100', '00100', '00100', '00100', '00100', '00100'],
     'O': ['01110', '10001', '10001', '10001', '10001', '10001', '01110'],
-    'G': ['01111', '10000', '10000', '10111', '10001', '10001', '01111'],
-    'N': ['10001', '11001', '11001', '10101', '10011', '10011', '10001'],
   };
   @override
   void paint(Canvas canvas, Size size) {
-    const title = 'ARCTOGANG';
+    const title = 'ARCTO';
     final step = math.min(size.width / (title.length * 6 - 1), size.height / 7);
     final paint = Paint()..color = color;
     for (var c = 0; c < title.length; c++) {
