@@ -2,7 +2,7 @@
 
 <h1 align="center">Arcto</h1>
 <p align="center">Офлайн-читалка для Android · 15 библиотек · 8 655 материалов</p>
-<p align="center"><strong><a href="https://github.com/Zhulat/ARCTO/releases/download/v1.6.1/Arcto_1.6.1_ARM64.apk">Скачать APK 1.6.1 · ARM64</a></strong> &nbsp; · &nbsp; <a href="https://github.com/Zhulat/ARCTO/releases/tag/v1.6.1">Релиз</a> &nbsp; · &nbsp; <a href="CHANGELOG_1_6_1.md">Что нового</a> &nbsp; · &nbsp; <a href="#build">Сборка из исходников</a></p>
+<p align="center"><strong><a href="https://github.com/arctogang/ARCTO/releases/download/v1.6.1/Arcto_1.6.1_ARM64.apk">Скачать APK 1.6.1 · ARM64</a></strong> &nbsp; · &nbsp; <a href="https://github.com/arctogang/ARCTO/releases/tag/v1.6.1">Релиз</a> &nbsp; · &nbsp; <a href="CHANGELOG_1_6_1.md">Что нового</a> &nbsp; · &nbsp; <a href="#build">Сборка из исходников</a></p>
 
 Arcto объединяет архивы сайтов, книги и материалы конференций в одной читалке. Можно искать по тексту, открывать статьи по авторам, добавлять свои книги и возвращаться к месту чтения. Тексты и иллюстрации уже в APK. При первом открытии Arcto распаковывает выбранную библиотеку на устройстве.
 
@@ -14,7 +14,7 @@ Arcto объединяет архивы сайтов, книги и матери
 
 ## Установка
 
-1. В разделе [Releases](https://github.com/Zhulat/ARCTO/releases) откройте релиз **v1.6.1** и скачайте `Arcto_1.6.1_ARM64.apk` (125,6 МиБ).
+1. В разделе [Releases](https://github.com/arctogang/ARCTO/releases) откройте релиз **v1.6.1** и скачайте `Arcto_1.6.1_ARM64.apk` (125,6 МиБ).
 2. Откройте APK на Android с процессором ARM64. В списке приложений читалка называется **Arcto**.
 3. Для обновления с версии 1.5.9 или 1.6.0 с той же подписью выберите «Обновить». Если Android сообщает о несовместимой подписи, сохраните свои книги и отметки перед любыми действиями с установленной версией.
 

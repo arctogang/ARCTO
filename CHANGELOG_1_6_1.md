@@ -1,6 +1,6 @@
 # Arcto 1.6.1 · Android ARM64
 
-[Скачать Arcto 1.6.1 для Android](https://github.com/Zhulat/ARCTO/releases/download/v1.6.1/Arcto_1.6.1_ARM64.apk) · 125,6 МиБ
+[Скачать Arcto 1.6.1 для Android](https://github.com/arctogang/ARCTO/releases/download/v1.6.1/Arcto_1.6.1_ARM64.apk) · 125,6 МиБ
 
 На телефоне откройте скачанный APK и выберите «Установить» или «Обновить». Подпись совпадает с версией 1.6.0. Удалять прежнюю версию перед обновлением не нужно.
 
