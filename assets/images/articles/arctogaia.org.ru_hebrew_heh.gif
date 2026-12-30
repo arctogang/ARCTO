@@ -1,0 +1,14 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+
+	<meta name="keywords" content="домен, регистратор, доменные имена, регистрация доменов, domain, idn, whois">
+	<meta content="text/html" charset="utf-8" http-equiv="Content-Type" />
+
+	<link rel="stylesheet" href="/style.css" type="text/css" />
+	<title>
+	<br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function ereg_replace() in /home/parking/park7.ru/index.php:14
+Stack trace:
+#0 {main}
+  thrown in <b>/home/parking/park7.ru/index.php</b> on line <b>14</b><br />

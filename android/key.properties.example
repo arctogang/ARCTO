@@ -1,0 +1,6 @@
+# Copy this file to android/key.properties and fill in your own values.
+# Keep key.properties and the .jks file private.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=arctogang
+storeFile=C:\\Users\\YOUR_NAME\\keys\\arctogang-release.jks

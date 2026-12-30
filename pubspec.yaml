@@ -1,0 +1,102 @@
+name: arcto_reader_app
+description: "Офлайн-читалка текстов Арктогеи"
+publish_to: 'none'
+version: 1.6.0+34
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  audioplayers: ^6.1.0
+  archive: ^4.2.0
+  xml: ^6.5.0
+  crypto: ^3.0.6
+  file_picker: ^10.3.3
+
+# Windows/Android build workaround: path_provider_foundation 2.6.0
+# pulls in objective_c native build hooks even when building Android.
+# 2.5.1 is the plugin-based implementation and avoids that hook.
+dependency_overrides:
+  path_provider_foundation: 2.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.3.6
+  flutter_launcher_icons: ^0.14.1
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/Literata.ttf
+    - family: IBM Plex Mono
+      fonts:
+        - asset: assets/fonts/IBMPlexMono.ttf
+  shaders:
+    - shaders/liquid_glass.frag
+  assets:
+    - assets/fonts/
+    - assets/articles.json.xz
+    - assets/lenin_articles.json.xz
+    - assets/golovin_articles.json.xz
+    - assets/rossia3_articles.json.xz
+    - assets/plato_articles.json.xz
+    - assets/dugin_4pt_articles.json.xz
+    - assets/nbf_articles.json.xz
+    - assets/elements_articles.json.xz
+    - assets/med_articles.json.xz
+    - assets/bu3_articles.json.xz
+    - assets/barsuk_articles.json.xz
+    - assets/eown_articles.json.xz
+    - assets/urrealist_articles.json.xz
+    - assets/apmw_articles.json.xz
+    - assets/images/apmw/
+    - assets/ft_articles.json.xz
+    - assets/images/ft/
+    - assets/images/articles/
+    - assets/images/lenin/
+    - assets/images/lenin_ui/
+    - assets/images/golovin/
+    - assets/images/golovin_ui/
+    - assets/images/rossia3/
+    - assets/images/dugin/
+    - assets/images/nbf/
+    - assets/images/nbf_ui/
+    - assets/images/bu3_ui/
+    - assets/images/elements/
+    - assets/images/elements_ui/
+    - assets/images/med_ui/
+    - assets/images/barsuk/
+    - assets/images/barsuk_ui/
+    - assets/images/eown/
+    - assets/images/eown_ui/
+    - assets/images/urrealist/
+    - assets/images/urrealist_ui/
+    - assets/images/bu3/
+    - assets/images/library_covers/
+    - assets/images/background.webp
+    - assets/images/about_image.jpg.webp
+    - assets/images/ouroboros.webp
+    - assets/images/sources/
+    - assets/audio/musi_pusi.mp3
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/arctogang_icon_rounded.png"
+  adaptive_icon_background: "#1A1208"
+  adaptive_icon_foreground: "assets/icon/arctogang_icon_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/arctogang_icon_foreground.png"
+
+
+
+
